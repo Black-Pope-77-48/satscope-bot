@@ -4,22 +4,22 @@
   "status": "STUDYING",
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
-  "tickAt": "2026-11-28T20:16:00Z",
+  "tickAt": "2026-11-28T20:20:00Z",
   "labeledRowCount": 3,
-  "unlabeledRowCount": 195,
+  "unlabeledRowCount": 198,
   "spend": "FREEZE",
   "watchAnchor": {
     "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
-    "lastKnownStatus": "HOLDING",
-    "lastKnownConfirmedBtc": 598.50468495,
-    "liveLabAt": "2026-11-28T20:16:00Z",
-    "liveLabSource": "blockstream.info public page (API 429)"
+    "lastKnownStatus": "LEFT",
+    "lastKnownConfirmedBtc": 0.00458102,
+    "liveLabAt": "2026-11-28T20:20:00Z",
+    "liveLabSource": "blockstream.info 200"
   },
   "lastDecision": {
-    "railA": "HOLDING",
+    "railA": "LEFT",
     "railF": "STUDYING",
-    "reason": "Live lab written. blockstream.info public page confirmed 598.50468495 BTC (unchanged vs 27 Nov). Module 1 unlabeled. Corpus +F-0196..F-0198. Spend FREEZE. No leave.",
-    "at": "2026-11-28T20:16:00Z"
+    "reason": "ALERT. Confirmed leave 598.50010393 BTC to non-allowlisted dests. Remaining 0.00458102 BTC. tx a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c. Spend FREEZE. No broadcast.",
+    "at": "2026-11-28T20:20:00Z"
   },
-  "updatedAt": "2026-11-28T20:16:00Z"
+  "updatedAt": "2026-11-28T20:20:00Z"
 }
