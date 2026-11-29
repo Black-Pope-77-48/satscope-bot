@@ -4,22 +4,22 @@
   "status": "STUDYING",
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
-  "tickAt": "2026-11-28T20:20:00Z",
+  "tickAt": "2026-11-29T20:18:00Z",
   "labeledRowCount": 3,
-  "unlabeledRowCount": 198,
+  "unlabeledRowCount": 201,
   "spend": "FREEZE",
   "watchAnchor": {
     "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
     "lastKnownStatus": "LEFT",
     "lastKnownConfirmedBtc": 0.00458102,
-    "liveLabAt": "2026-11-28T20:20:00Z",
+    "liveLabAt": "2026-11-29T20:18:00Z",
     "liveLabSource": "blockstream.info 200"
   },
   "lastDecision": {
     "railA": "LEFT",
     "railF": "STUDYING",
-    "reason": "ALERT. Confirmed leave 598.50010393 BTC to non-allowlisted dests. Remaining 0.00458102 BTC. tx a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c. Spend FREEZE. No broadcast.",
-    "at": "2026-11-28T20:20:00Z"
+    "reason": "Unchanged LEFT. Confirmed 0.00458102 BTC. No new leave this tick. Prior leave tx a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c. Module 1 unlabeled. Corpus +F-0202..F-0204. Spend FREEZE. No broadcast.",
+    "at": "2026-11-29T20:18:00Z"
   },
-  "updatedAt": "2026-11-28T20:20:00Z"
+  "updatedAt": "2026-11-29T20:18:00Z"
 }
