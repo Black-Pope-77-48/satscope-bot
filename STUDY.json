@@ -4,22 +4,22 @@
   "status": "STUDYING",
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
-  "tickAt": "2026-12-01T20:23:00Z",
+  "tickAt": "2026-12-02T20:27:00Z",
   "labeledRowCount": 3,
-  "unlabeledRowCount": 207,
+  "unlabeledRowCount": 210,
   "spend": "FREEZE",
   "watchAnchor": {
     "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
     "lastKnownStatus": "LEFT",
     "lastKnownConfirmedBtc": 0.00413007,
-    "liveLabAt": "2026-12-01T20:23:00Z",
+    "liveLabAt": "2026-12-02T20:27:00Z",
     "liveLabSource": "blockstream.info 200"
   },
   "lastDecision": {
     "railA": "LEFT",
     "railF": "STUDYING",
-    "reason": "Unchanged LEFT. Confirmed 0.00413007 BTC. Spent delta 0 sats under threshold. No new leave this tick. Prior leave tx a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c. Module 1 unlabeled. Corpus +F-0208..F-0210. Spend FREEZE. No broadcast.",
-    "at": "2026-12-01T20:23:00Z"
+    "reason": "Unchanged LEFT. Confirmed 0.00413007 BTC. Spent delta 0 sats under threshold. No new leave this tick. Prior leave tx a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c. Module 1 unlabeled. Corpus +F-0211..F-0213. Spend FREEZE. No broadcast.",
+    "at": "2026-12-02T20:27:00Z"
   },
-  "updatedAt": "2026-12-01T20:23:00Z"
+  "updatedAt": "2026-12-02T20:27:00Z"
 }
