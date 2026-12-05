@@ -5,21 +5,28 @@
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
   "tickAt": "2026-12-05T20:13:00Z",
-  "labeledRowCount": 3,
-  "unlabeledRowCount": 219,
+  "labeledRowCount": 6,
+  "unlabeledRowCount": 216,
   "spend": "FREEZE",
   "watchAnchor": {
     "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
+    "federation": "bc1qdlld6antmv4xug242ed83q7k4rqw50cwfns38szx4qu2f4jwaxxsuhwxxr",
+    "allowlist": [
+      "3KPfs8jQQWuWEaX4ozH6RQoqe5up7f4yPk"
+    ],
+    "thresholdBtc": 0.01,
+    "role": "observed_inventory",
     "lastKnownStatus": "LEFT",
     "lastKnownConfirmedBtc": 0.00413007,
     "liveLabAt": "2026-12-05T20:13:00Z",
-    "liveLabSource": "blockstream.info 200"
+    "liveLabSource": "blockstream.info 200",
+    "liveLabMempoolFundedSats": 0
   },
   "lastDecision": {
     "railA": "LEFT",
     "railF": "STUDYING",
-    "reason": "Unchanged LEFT. Confirmed 0.00413007 BTC. Spent delta 0 sats under threshold. No new leave this tick. Prior leave tx a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c. Module 1 unlabeled. Corpus +F-0220..F-0222. Spend FREEZE. No broadcast.",
-    "at": "2026-12-05T20:13:00Z"
+    "reason": "Principal Confirm on F-0220..F-0222. Unchanged LEFT. Confirmed 0.00413007 BTC. Module 1 still open. Spend FREEZE.",
+    "at": "2026-12-05T20:17:00Z"
   },
-  "updatedAt": "2026-12-05T20:13:00Z"
+  "updatedAt": "2026-12-05T20:17:00Z"
 }
