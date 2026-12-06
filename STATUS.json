@@ -1,20 +1,20 @@
 {
   "bot": "ScopeBot",
-  "updatedAt": "2026-12-06T01:44:48Z",
+  "updatedAt": "2026-12-06T10:29:27Z",
   "source": "https://mempool.space",
   "github": "Black-Pope-77-48/satscope-bot",
   "fork": "Black-Pope-77-48/mempool",
   "fees": {
-    "fastestFee": 2,
+    "fastestFee": 1,
     "halfHourFee": 1,
     "hourFee": 1,
     "economyFee": 1,
     "minimumFee": 1
   },
   "mempool": {
-    "count": 84829,
-    "vsize": 32375347,
-    "totalFee": 5941338
+    "count": 75353,
+    "vsize": 31582117,
+    "totalFee": 4293906
   },
   "condition": "empty"
 }
