@@ -4,8 +4,8 @@
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
   "labeledRowCount": 6,
-  "unlabeledRowCount": 237,
-  "tickAt": "2026-12-12T20:14:00Z",
+  "unlabeledRowCount": 240,
+  "tickAt": "2026-12-13T20:15:00Z",
   "spend": "FREEZE",
   "watchAnchor": {
     "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
@@ -17,7 +17,7 @@
     "role": "observed_inventory",
     "lastKnownStatus": "LEFT",
     "lastKnownConfirmedBtc": 0.00413007,
-    "liveLabAt": "2026-12-12T20:14:00Z",
+    "liveLabAt": "2026-12-13T20:15:00Z",
     "liveLabSource": "blockstream.info 200",
     "liveLabMempoolFundedSats": 0
   },
@@ -28,8 +28,8 @@
     "railD": "CONFIRMED",
     "railE": "PRE-REVENUE",
     "railF": "STUDYING",
-    "reason": "Unchanged LEFT. Confirmed 0.00413007 BTC from blockstream.info. Spent delta 0. Module 1 still open. Corpus +F-0241..F-0243 unlabeled. Spend FREEZE. No broadcast.",
-    "at": "2026-12-12T20:14:00Z"
+    "reason": "Unchanged LEFT. Confirmed 0.00413007 BTC from blockstream.info. Spent delta 0. Module 1 still open. Corpus +F-0244..F-0246 unlabeled. Spend FREEZE. No broadcast.",
+    "at": "2026-12-13T20:15:00Z"
   },
   "note": "Study plane trains on watch data. Does not spend rail A. Alert rules unchanged \u2014 >= 0.01 BTC to a dest that is not federation and not 3KPfs8jQQWuWEaX4ozH6RQoqe5up7f4yPk."
 }
