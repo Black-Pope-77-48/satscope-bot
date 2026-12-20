@@ -1,27 +1,14 @@
 {
   "rail": "F",
   "status": "STUDYING",
-  "tickAt": "2026-12-20T20:15:00Z",
   "currentModule": 1,
-  "currentLesson": "lesson-01-units-utxo",
+  "tickAt": "2026-12-20T20:21:00Z",
+  "confirmedBtc": 0.00423007,
+  "statusRailA": "LEFT",
+  "source": "blockstream.info 200",
+  "unlabeledRowCount": 264,
   "labeledRowCount": 6,
-  "unlabeledRowCount": 261,
   "spend": "FREEZE",
-  "lastDecision": {
-    "railA": "LEFT",
-    "railBGate": "FREEZE",
-    "railC": "IDLE",
-    "railD": "CONFIRMED",
-    "railE": "PRE-REVENUE",
-    "railF": "STUDYING",
-    "reason": "Unchanged LEFT. Confirmed 0.00423007 BTC from blockchain.info 200. Spent delta 0. Inbound 0. Module 1 still open. Corpus +F-0265..F-0267 unlabeled. Spend FREEZE. No broadcast.",
-    "at": "2026-12-20T20:15:00Z"
-  },
-  "watchAnchor": {
-    "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
-    "lastKnownStatus": "LEFT",
-    "lastKnownConfirmedBtc": 0.00423007,
-    "liveLabSource": "blockchain.info 200"
-  },
-  "updatedAt": "2026-12-20T20:15:00Z"
+  "lastDecision": "Unchanged LEFT. Confirmed 0.00423007 BTC from blockstream.info 200. Spent delta 0. Inbound 0. Module 1 still open. Corpus +F-0268..F-0270 unlabeled. Spend FREEZE. No broadcast.",
+  "updatedAt": "2026-12-20T20:21:00Z"
 }
