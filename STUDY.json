@@ -1,26 +1,12 @@
 {
   "rail": "F",
   "status": "STUDYING",
+  "tickAt": "2026-12-20T20:15:00Z",
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
   "labeledRowCount": 6,
-  "unlabeledRowCount": 258,
-  "tickAt": "2026-12-19T20:21:00Z",
+  "unlabeledRowCount": 261,
   "spend": "FREEZE",
-  "watchAnchor": {
-    "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
-    "federation": "bc1qdlld6antmv4xug242ed83q7k4rqw50cwfns38szx4qu2f4jwaxxsuhwxxr",
-    "allowlist": [
-      "3KPfs8jQQWuWEaX4ozH6RQoqe5up7f4yPk"
-    ],
-    "thresholdBtc": 0.01,
-    "role": "observed_inventory",
-    "lastKnownStatus": "LEFT",
-    "lastKnownConfirmedBtc": 0.00423007,
-    "liveLabAt": "2026-12-19T20:21:00Z",
-    "liveLabSource": "blockstream.info 200",
-    "liveLabMempoolFundedSats": 0
-  },
   "lastDecision": {
     "railA": "LEFT",
     "railBGate": "FREEZE",
@@ -28,8 +14,14 @@
     "railD": "CONFIRMED",
     "railE": "PRE-REVENUE",
     "railF": "STUDYING",
-    "reason": "Unchanged LEFT. Confirmed 0.00423007 BTC (+10000 sats inbound under threshold) from blockstream.info 200. Spent delta 0. Module 1 still open. Corpus +F-0262..F-0264 unlabeled. Spend FREEZE. No broadcast.",
-    "at": "2026-12-19T20:21:00Z"
+    "reason": "Unchanged LEFT. Confirmed 0.00423007 BTC from blockchain.info 200. Spent delta 0. Inbound 0. Module 1 still open. Corpus +F-0265..F-0267 unlabeled. Spend FREEZE. No broadcast.",
+    "at": "2026-12-20T20:15:00Z"
   },
-  "note": "Study plane trains on watch data. Does not spend rail A. Alert rules unchanged — >= 0.01 BTC to a dest that is not federation and not 3KPfs8jQQWuWEaX4ozH6RQoqe5up7f4yPk."
+  "watchAnchor": {
+    "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
+    "lastKnownStatus": "LEFT",
+    "lastKnownConfirmedBtc": 0.00423007,
+    "liveLabSource": "blockchain.info 200"
+  },
+  "updatedAt": "2026-12-20T20:15:00Z"
 }
