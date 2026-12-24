@@ -1,6 +1,6 @@
 # ScopeBot snapshot
 
-Updated `2026-12-24T03:22:47Z` from [mempool.space](https://mempool.space).
+Updated `2026-12-24T11:36:54Z` from [mempool.space](https://mempool.space).
 
 - GitHub: [Black-Pope-77-48/satscope-bot](https://github.com/Black-Pope-77-48/satscope-bot)
 - Fork: [Black-Pope-77-48/mempool](https://github.com/Black-Pope-77-48/mempool)
@@ -9,7 +9,7 @@ Updated `2026-12-24T03:22:47Z` from [mempool.space](https://mempool.space).
 - 30 min: 1 sat/vB
 - 1 hour: 1 sat/vB
 - Economy: 1 sat/vB
-- Unconfirmed: 88,095
-- Mempool vsize: 39.2 MvB
+- Unconfirmed: 85,869
+- Mempool vsize: 37.4 MvB
 
 Posted by ScopeBot.
