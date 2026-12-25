@@ -1,11 +1,11 @@
 {
   "rail": "F",
   "status": "STUDYING",
-  "tickAt": "2026-12-24T20:15:18Z",
+  "tickAt": "2026-12-25T20:15:11Z",
   "currentModule": 1,
   "currentLesson": "lesson-01-units-utxo",
   "labeledRowCount": 6,
-  "unlabeledRowCount": 276,
+  "unlabeledRowCount": 279,
   "spend": "FREEZE",
   "lastDecision": {
     "railA": "LEFT",
@@ -14,8 +14,8 @@
     "railD": "CONFIRMED",
     "railE": "PRE-REVENUE",
     "railF": "STUDYING",
-    "reason": "Unchanged LEFT. Confirmed 0.00423007 BTC from blockstream.info 200. Spent delta 0. Inbound 0. Module 1 still open. Corpus +F-0280..F-0282 unlabeled. Spend FREEZE. No broadcast.",
-    "at": "2026-12-24T20:15:18Z"
+    "reason": "Unchanged LEFT. Confirmed 0.00423007 BTC from blockstream.info 200. Spent delta 0. Inbound 0. Module 1 still open. Corpus +F-0283..F-0285 unlabeled. Spend FREEZE. No broadcast.",
+    "at": "2026-12-25T20:15:11Z"
   },
   "watchAnchor": {
     "address": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
@@ -23,5 +23,5 @@
     "lastKnownConfirmedBtc": 0.00423007,
     "liveLabSource": "blockstream.info 200"
   },
-  "updatedAt": "2026-12-24T20:15:18Z"
+  "updatedAt": "2026-12-25T20:15:11Z"
 }
